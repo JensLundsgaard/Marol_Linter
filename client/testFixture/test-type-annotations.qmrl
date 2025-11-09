@@ -1,0 +1,6 @@
+GateRealization[
+    routed_gates = CX
+    name = 'TypeAnnotationTest'
+    data = (path, source, destination)
+    realize_gate = Some(GateRealization{path = x})
+]

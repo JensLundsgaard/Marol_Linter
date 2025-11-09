@@ -1,0 +1,21 @@
+GateRealization[
+    routed_gates = CX
+    name = 'ValidGate'
+    data = (path : Vec<Location>)
+    realize_gate = if (Gate.gate_type()) == CX
+        then Some(GateRealization{path = x})
+        else None
+]
+
+Transition[
+    name = 'ValidTransition'
+    get_transitions = Vec().push(Transition{na=Location(0)})
+    apply = identity_application(step)
+    cost = 0.0
+]
+
+Architecture[
+    name = 'ValidArch'
+    data = (width : Int, height : Int)
+    get_locations = Arch.locations()
+]

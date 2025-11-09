@@ -1,0 +1,9 @@
+GateRealization[
+    name = 'MissingFieldsGate'
+    data = (path : Vec<Location>)
+]
+
+Transition[
+    name = 'MissingFieldsTransition'
+    get_transitions = Vec().push(Transition{na=Location(0)})
+]
